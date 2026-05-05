@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: article-service  # 必须和Nacos的Data ID前缀一致
+
+  cloud:
+    nacos:
+      # Nacos地址
+      server-addr: 127.0.0.1:8848
+      # 配置中心
+      config:
+        file-extension: yaml   # 后缀 yaml
+        group: DEFAULT_GROUP   # 分组
+        namespace: 2d73fce4-5ebe-4b77-b119-8186e9a39d78
+
+      discovery:
+        namespace: 2d73fce4-5ebe-4b77-b119-8186e9a39d78
